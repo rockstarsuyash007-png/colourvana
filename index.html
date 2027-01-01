@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ColorVana — Unleash Your Colors, Create Your Art.</title>
+  <meta name="description" content="ColorVana is a premium online reference colouring studio featuring traditional Indian Rangoli, Mandala Art, original Anime & Manga, Abstract Zentangle, Botanical, Fantasy, Fashion, and Mixed designs." />
+  <meta property="og:title" content="ColorVana — Online Reference Colouring Studio" />
+  <meta property="og:description" content="Unleash Your Colors, Create Your Art. View a coloured reference side by side with crisp black-and-white line art and colour directly in your browser." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="ColorVana Home">
+        <!-- Original ColorVana SVG Logo -->
+        <svg width="42" height="42" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="cvGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#6D28D9"/>
+              <stop offset="52%" stop-color="#0D9488"/>
+              <stop offset="100%" stop-color="#F43F5E"/>
+            </linearGradient>
+          </defs>
+          <rect width="48" height="48" rx="14" fill="url(#cvGrad)"/>
+          <path d="M24 10C17 10 11 16 11 23C11 30 16.5 36 24 36C27.5 36 29 33.8 29 31.8C29 30.2 27.6 29 27.6 27.4C27.6 25.8 29.2 24.5 31.2 24.5H33C35.8 24.5 38 22.3 38 19.5C38 14.2 31.8 10 24 10Z" fill="#FAF7F2"/>
+          <circle cx="19" cy="19" r="2.6" fill="#F43F5E"/>
+          <circle cx="25" cy="16.5" r="2.4" fill="#F59E0B"/>
+          <circle cx="18" cy="26.5" r="2.5" fill="#0D9488"/>
+          <circle cx="25" cy="22.8" r="2.2" fill="#6D28D9"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">ColorVana</span>
+          <span class="brand-tag">Unleash Your Colors, Create Your Art.</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#rangoli" class="nav-link">Rangoli</a>
+        <a href="#trending" class="nav-link">Trending</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary btn-sm" id="btnRandomHero" type="button">Start Colouring</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#gallery">Full Gallery</a>
+      <a href="#rangoli">Rangoli Collection</a>
+      <a href="#trending">Trending Designs</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">Side-by-Side Reference Colouring Studio</div>
+          <h1>Unleash Your Colors, <span>Create Your Art.</span></h1>
+          <p class="hero-copy">
+            Explore intricate Indian Rangoli, calming Mandalas, original Anime &amp; Manga illustrations, botanical roses, and fantasy art. Study the coloured reference on the left and paint the matching black-and-white outline on the right.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#gallery" class="btn btn-primary">Explore Gallery</a>
+            <button class="btn btn-secondary" id="btnOpenFeatured" type="button">Open Floral Diwali Rangoli</button>
+          </div>
+          <div class="hero-stats">
+            <div><strong id="statTotal">12</strong>Original Artworks</div>
+            <div><strong>8</strong>Curated Categories</div>
+            <div><strong>100%</strong>Browser-Based &amp; Free</div>
+          </div>
+        </div>
+
+        <div class="hero-showcase" aria-label="Reference and Outline Preview">
+          <div class="showcase-card">
+            <img src="assets/rangoli/floral-diwali-reference.svg" alt="Floral Diwali Rangoli coloured reference preview" />
+            <div class="showcase-label ref">Coloured Reference</div>
+          </div>
+          <div class="showcase-card">
+            <img src="assets/rangoli/floral-diwali-outline.svg" alt="Floral Diwali Rangoli black and white outline preview" />
+            <div class="showcase-label out">Your Canvas</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search -->
+    <section class="container">
+      <form class="search-bar-wrap" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="Search Rangoli, mandala, anime, rose, castle..." aria-label="Search colouring pages" />
+        <button class="btn btn-primary btn-sm" type="submit">Search</button>
+      </form>
+    </section>
+
+    <!-- Popular Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Popular Categories</h2>
+            <p class="section-subtitle">Choose a collection to filter the Reference Colouring gallery.</p>
+          </div>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Trending Designs -->
+    <section class="section" id="trending">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Trending Designs</h2>
+            <p class="section-subtitle">Community-favourite reference artworks ready to colour right now.</p>
+          </div>
+        </div>
+        <div class="artwork-grid" id="trendingGrid"></div>
+      </div>
+    </section>
+
+    <!-- Optional Adsterra Slot (Disabled by default — see README.md before enabling) -->
+    <div class="container">
+      <div class="ad-slot-wrapper" id="adsterra-banner-slot" aria-label="Advertisement">
+        <!-- Paste authorised Adsterra display banner code here later and change CSS display:none to display:block -->
+      </div>
+    </div>
+
+    <!-- Popular Rangoli Collection -->
+    <section class="section" id="rangoli">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Popular Rangoli Collection</h2>
+            <p class="section-subtitle">Traditional Indian floral, peacock, and geometric Rangoli patterns with vivid colour guides.</p>
+          </div>
+        </div>
+        <div class="artwork-grid" id="rangoliGrid"></div>
+      </div>
+    </section>
+
+    <!-- Full Gallery -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Latest Colouring Pages</h2>
+            <p class="section-subtitle">Filter by category or search by keyword and click Open &amp; Colour.</p>
+          </div>
+        </div>
+        <div class="filter-pills" id="filterPills"></div>
+        <div class="artwork-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Ready for Your Next Masterpiece?</h2>
+          <p>Jump straight into the ColorVana Reference Studio with smart paint bucket fill, smooth brush &amp; pencil strokes, undo/redo history, zoom, and high-quality PNG export.</p>
+          <button class="btn btn-coral" id="btnRandomCta" type="button">Surprise Me with an Artwork</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-name" style="margin-bottom:8px;">ColorVana</div>
+          <p style="font-size:0.9rem;color:var(--text-muted);max-width:340px;">
+            Unleash Your Colors, Create Your Art. A modern browser-based reference colouring studio built for creativity, focus, and relaxation.
+          </p>
+        </div>
+        <div class="footer-links">
+          <strong style="margin-bottom:4px;">Explore</strong>
+          <a href="#categories">Categories</a>
+          <a href="#rangoli">Rangoli Collection</a>
+          <a href="#trending">Trending Designs</a>
+          <a href="#gallery">All Artworks</a>
+        </div>
+        <div class="footer-links">
+          <strong style="margin-bottom:4px;">Information</strong>
+          <button type="button" data-modal="about">About Us</button>
+          <button type="button" data-modal="contact">Contact Us</button>
+          <button type="button" data-modal="privacy">Privacy Policy</button>
+          <button type="button" data-modal="terms">Terms &amp; Conditions</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2027 ColorVana. All artwork entries are original creative designs.</span>
+        <span>Your colouring activity stays locally in your browser.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DEDICATED REFERENCE COLOURING STUDIO -->
+  <div class="studio-overlay" id="studioOverlay" role="dialog" aria-modal="true" aria-label="ColorVana Reference Colouring Studio">
+    <div class="studio-topbar">
+      <div class="studio-title-group">
+        <button class="btn btn-secondary btn-sm" id="btnCloseStudio" type="button">&larr; Back</button>
+        <div class="studio-art-title" id="studioArtTitle">Reference Studio</div>
+      </div>
+      <div class="studio-actions">
+        <button class="tool-btn" id="btnZoomOut" type="button" title="Zoom Out">&minus;</button>
+        <button class="tool-btn" id="btnZoomFit" type="button" title="Fit to Screen">100%</button>
+        <button class="tool-btn" id="btnZoomIn" type="button" title="Zoom In">+</button>
+        <button class="btn btn-primary btn-sm" id="btnDownloadPng" type="button">Download PNG</button>
+      </div>
+    </div>
+
+    <!-- Mobile toggle between Reference and Canvas -->
+    <div class="mobile-view-toggle">
+      <button type="button" id="toggleCanvasBtn" class="active">Colouring Canvas</button>
+      <button type="button" id="toggleRefBtn">Coloured Reference</button>
+    </div>
+
+    <div class="studio-workspace">
+      <!-- LEFT: Non-editable coloured reference -->
+      <section class="studio-pane hidden-mobile" id="refPane" aria-label="Coloured Reference Image">
+        <div class="pane-header ref-head">
+          <span>Coloured Reference (View Only)</span>
+          <span id="studioDiffBadge">Medium</span>
+        </div>
+        <div class="ref-image-wrap">
+          <img id="referenceImg" src="" alt="Coloured reference artwork" draggable="false" />
+        </div>
+      </section>
+
+      <!-- RIGHT: Dual-layer HTML5 Canvas -->
+      <section class="studio-pane" id="canvasPane" aria-label="Editable Colouring Canvas">
+        <div class="pane-header canvas-head">
+          <span>Your Colouring Canvas</span>
+          <span id="canvasStatus">Ready</span>
+        </div>
+        <div class="canvas-viewport" id="canvasViewport">
+          <div class="canvas-stage" id="canvasStage">
+            <canvas id="paintCanvas" width="800" height="800"></canvas>
+            <canvas id="outlineCanvas" width="800" height="800"></canvas>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Studio Toolbar -->
+    <div class="studio-toolbar">
+      <div class="tool-group" role="toolbar" aria-label="Colouring Tools">
+        <button class="tool-btn active" data-tool="bucket" type="button">Bucket Fill</button>
+        <button class="tool-btn" data-tool="brush" type="button">Brush</button>
+        <button class="tool-btn" data-tool="pencil" type="button">Pencil</button>
+        <button class="tool-btn" data-tool="eraser" type="button">Eraser</button>
+        <label class="size-control">
+          Size
+          <input type="range" id="brushSize" min="2" max="48" value="14" />
+          <span id="brushSizeVal">14px</span>
+        </label>
+      </div>
+
+      <div class="palette-row" id="paletteRow" aria-label="Colour Palette"></div>
+
+      <div class="tool-group">
+        <button class="tool-btn" id="btnUndo" type="button" disabled>Undo</button>
+        <button class="tool-btn" id="btnRedo" type="button" disabled>Redo</button>
+        <button class="tool-btn" id="btnReset" type="button">Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation / Info Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h3 id="modalTitle">Notice</h3>
+      <div id="modalBody"></div>
+      <div class="modal-actions" id="modalActions">
+        <button class="btn btn-secondary btn-sm" id="modalCloseBtn" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
