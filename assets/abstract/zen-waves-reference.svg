@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#F0F9FF"/>
+  <rect x="60" y="60" width="680" height="680" rx="36" fill="#E0F2FE" stroke="#111111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 60 150 Q 230 75 400 150 T 740 150 L 740 740 L 60 740 Z" fill="#0284C7" stroke="#111111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 60 245 Q 230 170 400 245 T 740 245 L 740 740 L 60 740 Z" fill="#0D9488" stroke="#111111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 60 340 Q 230 265 400 340 T 740 340 L 740 740 L 60 740 Z" fill="#7C3AED" stroke="#111111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 60 435 Q 230 360 400 435 T 740 435 L 740 740 L 60 740 Z" fill="#F43F5E" stroke="#111111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 60 530 Q 230 455 400 530 T 740 530 L 740 740 L 60 740 Z" fill="#F59E0B" stroke="#111111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 60 625 Q 230 550 400 625 T 740 625 L 740 740 L 60 740 Z" fill="#34D399" stroke="#111111" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="220" cy="210" r="48" fill="#FACC15" stroke="#111111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="220" cy="210" r="24" fill="#FFFFFF" stroke="#111111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="540" cy="260" r="40" fill="#F472B6" stroke="#111111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="540" cy="260" r="20" fill="#FFFFFF" stroke="#111111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="380" cy="430" r="56" fill="#5EEAD4" stroke="#111111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="380" cy="430" r="28" fill="#FFFFFF" stroke="#111111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="200" cy="570" r="44" fill="#C084FC" stroke="#111111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="200" cy="570" r="22" fill="#FFFFFF" stroke="#111111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="580" cy="610" r="50" fill="#FDE047" stroke="#111111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="580" cy="610" r="25" fill="#FFFFFF" stroke="#111111" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

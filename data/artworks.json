@@ -1,0 +1,206 @@
+[
+  {
+    "id": "rangoli-001",
+    "title": "Floral Diwali Rangoli",
+    "category": "Rangoli Designs",
+    "difficulty": "Medium",
+    "referenceImage": "assets/rangoli/floral-diwali-reference.svg",
+    "outlineImage": "assets/rangoli/floral-diwali-outline.svg",
+    "description": "Traditional layered lotus and marigold Rangoli inspired by festive Diwali courtyards.",
+    "tags": [
+      "rangoli",
+      "diwali",
+      "floral",
+      "indian"
+    ],
+    "trending": true,
+    "featured": true
+  },
+  {
+    "id": "rangoli-002",
+    "title": "Peacock Rangoli",
+    "category": "Rangoli Designs",
+    "difficulty": "Advanced",
+    "referenceImage": "assets/rangoli/peacock-rangoli-reference.svg",
+    "outlineImage": "assets/rangoli/peacock-rangoli-outline.svg",
+    "description": "Vibrant peacock feather medallion with concentric jewel-toned eye motifs.",
+    "tags": [
+      "rangoli",
+      "peacock",
+      "indian",
+      "traditional"
+    ],
+    "trending": true,
+    "featured": true
+  },
+  {
+    "id": "rangoli-003",
+    "title": "Geometric Star Rangoli",
+    "category": "Rangoli Designs",
+    "difficulty": "Easy",
+    "referenceImage": "assets/rangoli/geometric-star-reference.svg",
+    "outlineImage": "assets/rangoli/geometric-star-outline.svg",
+    "description": "Crisp symmetrical star Rangoli designed with bold interlocking polygons.",
+    "tags": [
+      "rangoli",
+      "geometric",
+      "star",
+      "easy"
+    ],
+    "trending": false,
+    "featured": false
+  },
+  {
+    "id": "mandala-001",
+    "title": "Royal Lotus Mandala",
+    "category": "Mandala Art",
+    "difficulty": "Medium",
+    "referenceImage": "assets/mandala/royal-lotus-mandala-reference.svg",
+    "outlineImage": "assets/mandala/royal-lotus-mandala-outline.svg",
+    "description": "Balanced concentric lotus mandala with soothing floral symmetry.",
+    "tags": [
+      "mandala",
+      "lotus",
+      "relaxing",
+      "floral"
+    ],
+    "trending": true,
+    "featured": true
+  },
+  {
+    "id": "mandala-002",
+    "title": "Celestial Sun Mandala",
+    "category": "Mandala Art",
+    "difficulty": "Advanced",
+    "referenceImage": "assets/mandala/celestial-sun-mandala-reference.svg",
+    "outlineImage": "assets/mandala/celestial-sun-mandala-outline.svg",
+    "description": "Radiant 24-ray solar mandala framed inside a midnight indigo halo.",
+    "tags": [
+      "mandala",
+      "sun",
+      "celestial",
+      "advanced"
+    ],
+    "trending": false,
+    "featured": false
+  },
+  {
+    "id": "anime-001",
+    "title": "Sakiko — Lantern Festival",
+    "category": "Anime & Manga",
+    "difficulty": "Medium",
+    "referenceImage": "assets/anime/sakiko-lantern-girl-reference.svg",
+    "outlineImage": "assets/anime/sakiko-lantern-girl-outline.svg",
+    "description": "Original anime-inspired festival portrait with flowing hair ribbon and glowing lanterns.",
+    "tags": [
+      "anime",
+      "portrait",
+      "festival",
+      "original"
+    ],
+    "trending": true,
+    "featured": true
+  },
+  {
+    "id": "anime-002",
+    "title": "Mystic Kitsune Mask",
+    "category": "Anime & Manga",
+    "difficulty": "Easy",
+    "referenceImage": "assets/anime/mystic-kitsune-mask-reference.svg",
+    "outlineImage": "assets/anime/mystic-kitsune-mask-outline.svg",
+    "description": "Original folklore-inspired fox mask decorated with crimson swirls and teal ribbons.",
+    "tags": [
+      "anime",
+      "kitsune",
+      "mask",
+      "japanese"
+    ],
+    "trending": false,
+    "featured": false
+  },
+  {
+    "id": "abstract-001",
+    "title": "Zen Waves & Ornaments",
+    "category": "Abstract & Zentangle",
+    "difficulty": "Easy",
+    "referenceImage": "assets/abstract/zen-waves-reference.svg",
+    "outlineImage": "assets/abstract/zen-waves-outline.svg",
+    "description": "Flowing zentangle wave ribbons accented with bold floating ornamental spheres.",
+    "tags": [
+      "abstract",
+      "zentangle",
+      "waves",
+      "relaxing"
+    ],
+    "trending": false,
+    "featured": false
+  },
+  {
+    "id": "nature-001",
+    "title": "Botanical Rose & Butterfly",
+    "category": "Flowers & Nature",
+    "difficulty": "Medium",
+    "referenceImage": "assets/nature/botanical-rose-butterfly-reference.svg",
+    "outlineImage": "assets/nature/botanical-rose-butterfly-outline.svg",
+    "description": "Layered garden rose visited by a vibrant violet and teal butterfly.",
+    "tags": [
+      "nature",
+      "rose",
+      "butterfly",
+      "floral"
+    ],
+    "trending": true,
+    "featured": false
+  },
+  {
+    "id": "fantasy-001",
+    "title": "Crescent Moon Castle",
+    "category": "Fantasy Art",
+    "difficulty": "Medium",
+    "referenceImage": "assets/fantasy/crescent-moon-castle-reference.svg",
+    "outlineImage": "assets/fantasy/crescent-moon-castle-outline.svg",
+    "description": "Fairytale hilltop castle rising beneath a golden crescent moon and starry sky.",
+    "tags": [
+      "fantasy",
+      "castle",
+      "moon",
+      "magic"
+    ],
+    "trending": false,
+    "featured": true
+  },
+  {
+    "id": "fashion-001",
+    "title": "Couture Evening Gown",
+    "category": "Fashion & Lifestyle",
+    "difficulty": "Easy",
+    "referenceImage": "assets/fashion/couture-evening-gown-reference.svg",
+    "outlineImage": "assets/fashion/couture-evening-gown-outline.svg",
+    "description": "Glamorous pleated ballroom gown displayed under a gilded boutique arch.",
+    "tags": [
+      "fashion",
+      "dress",
+      "couture",
+      "lifestyle"
+    ],
+    "trending": false,
+    "featured": false
+  },
+  {
+    "id": "mixed-001",
+    "title": "Royal Paisley Medallion",
+    "category": "Mixed Designs",
+    "difficulty": "Medium",
+    "referenceImage": "assets/mixed/royal-paisley-medallion-reference.svg",
+    "outlineImage": "assets/mixed/royal-paisley-medallion-outline.svg",
+    "description": "Festive Indian-inspired medallion blending paisley teardrops and jewel accents.",
+    "tags": [
+      "mixed",
+      "paisley",
+      "indian",
+      "festival"
+    ],
+    "trending": false,
+    "featured": false
+  }
+]
